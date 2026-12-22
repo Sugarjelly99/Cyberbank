@@ -85,9 +85,6 @@ Problems solved along the way: a missing module caused by file location, a port 
 - Time to detect, time to fail over and request success during attacks have not yet been measured.
 - Future: live feature extraction, testing on unseen attack types, a separate backup database.
 
-## Use of AI
-An AI assistant (Claude) helped with planning, code and documentation.
-
 ## References
 - Sharafaldin, Lashkari and Ghorbani (2018). *Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization.* ICISSP.
 - Breiman (2001). *Random Forests.* Machine Learning 45.

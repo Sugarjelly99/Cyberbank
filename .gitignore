@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+bank.db
+traffic.log
+dashboard_backup.py
+fix.py
+data/*.csv

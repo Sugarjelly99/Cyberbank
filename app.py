@@ -1,8 +1,10 @@
 import streamlit as st
 
-pages = [st.Page("website.py", title="CyberBank", icon="🏦", default=True)]
+st.set_page_config(page_title="CyberBank | CyberPulse", page_icon="🏦", layout="wide")
 
-if st.session_state.get("user"):   # only after signing in
-    pages.append(st.Page("dashboard.py", title="CyberPulse", icon="🛡️"))
+login_page = st.Page("website.py", title="Sign in", icon="🏦", default=True)
+dashboard_page = st.Page("dashboard.py", title="CyberPulse", icon="🛡️")
 
-st.navigation(pages).run()
+# Keep both pages registered so sign-in and sign-out can always switch pages.
+# The dashboard itself stops before rendering when the session is signed out.
+st.navigation([login_page, dashboard_page], position="hidden").run()
